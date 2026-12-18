@@ -27,19 +27,19 @@
 ## 3. Görsel Analizler
 
 ### 3.1. Sözleşme Tipine Göre Ayrılma Oranı
-![Sözleşme Tipine Göre Ayrılma Oranı](reports/figures/01_churn_by_contract.png)
+![Sözleşme Tipine Göre Ayrılma Oranı](figures/01_churn_by_contract.png)
 * Aylık sözleşmelilerde ayrılma oranı **%42.7** ile zirvededir. 1 yıllık sözleşmede **%11.3**'e, 2 yıllık sözleşmede ise **%2.8**'e düşmektedir.
 
 ### 3.2. Ödeme Yöntemine Göre Ayrılma Oranı
-![Ödeme Yöntemine Göre Ayrılma Oranı](reports/figures/02_churn_by_payment_method.png)
+![Ödeme Yöntemine Göre Ayrılma Oranı](figures/02_churn_by_payment_method.png)
 * Elektronik çek (`Electronic check`) kullananların neredeyse yarısı (**%45.3**) ayrılırken, otomatik banka veya kredi kartı ödemesi olanlarda kayıp oranı **%15–17** bandında kalmaktadır.
 
 ### 3.3. Kalma Süresi (`tenure`) Dağılımı
-![Kalma Süresine Göre Müşteri Yoğunluğu](reports/figures/03_tenure_distribution_by_churn.png)
+![Kalma Süresine Göre Müşteri Yoğunluğu](figures/03_tenure_distribution_by_churn.png)
 * Ayrılan müşterilerin yoğunluğu (kırmızı eğri) **ilk 1–12 ay** arasında keskin bir tepe yapmaktadır. İlk yılını atlatan müşterilerde sadakat hızla artmaktadır.
 
 ### 3.4. Aylık Fatura (`MonthlyCharges`) Dağılımı
-![Aylık Fatura Tutarına Göre Müşteri Yoğunluğu](reports/figures/04_monthly_charges_distribution_by_churn.png)
+![Aylık Fatura Tutarına Göre Müşteri Yoğunluğu](figures/04_monthly_charges_distribution_by_churn.png)
 * Ayrılan müşteriler özellikle **70$ – 100$** aylık fatura bandında yoğunlaşmaktadır. Düşük faturalı (20$ – 30$) paketlerde ayrılma oldukça düşüktür.
 
 ---
