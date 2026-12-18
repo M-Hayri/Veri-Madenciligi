@@ -29,7 +29,7 @@ $K=2$ ile $K=8$ arasındaki değerler **Dirsek Yöntemi (Elbow / Inertia)** ve *
 | 7 | 2,204.45 | 0.4501 |
 | 8 | 1,863.21 | 0.4247 |
 
-![K-Means Elbow ve Silhouette Grafiği](reports/figures/06_kmeans_elbow_silhouette.png)
+![K-Means Elbow ve Silhouette Grafiği](figures/06_kmeans_elbow_silhouette.png)
 
 * **Neden $K=4$?** Inertia $K=2 \to 4$ arasında sert bir düşüş gösterip $K=4$'ten sonra yataylaşmaktadır. Aynı zamanda Silhouette Skoru $K=3$'teki düşüşün ardından **$K=4$'te tekrar `0.4722` zirvesine** ulaşmakta ve $K=5$'ten sonra sürekli düşmektedir.
 
@@ -37,7 +37,7 @@ $K=2$ ile $K=8$ arasındaki değerler **Dirsek Yöntemi (Elbow / Inertia)** ve *
 
 ## 3. $K=4$ Müşteri Segmentleri ve Persona Analizi
 
-![K-Means Müşteri Segmentleri](reports/figures/07_customer_segments.png)
+![K-Means Müşteri Segmentleri](figures/07_customer_segments.png)
 
 | Segment | Müşteri Personası | Müşteri Sayısı | Ort. Süre (Ay) | Ort. Aylık Fatura ($) | Ort. Toplam Ödeme ($) | Gerçek Churn Oranı (%) |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
